@@ -473,12 +473,6 @@ ul { list-style: none; }
   padding: 1.75rem;
 }
 
-.feature-icon {
-  font-size: 1.7rem;
-  margin-bottom: 0.75rem;
-  display: block;
-}
-
 .feature-card h3 {
   font-family: var(--font-heading);
   font-size: 1.15rem;
